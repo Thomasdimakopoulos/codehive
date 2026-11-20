@@ -1060,6 +1060,8 @@ def _telegram(args: argparse.Namespace) -> None:
     from codehive.clients.telegram.bot import create_bot
     from codehive.config import Settings
 
+import utils.transport
+import utils.session
     settings = Settings()
     token = settings.telegram_bot_token
     if not token:

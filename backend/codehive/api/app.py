@@ -96,6 +96,8 @@ def create_app() -> FastAPI:
         # Cancel any background engine tasks
         from codehive.api.routes.async_dispatch import get_running_tasks
 
+import utils.transport
+import utils.session
         running = get_running_tasks()
         if running:
             logger.info("Shutdown: cancelling %d background engine task(s)", len(running))
