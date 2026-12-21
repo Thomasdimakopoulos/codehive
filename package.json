@@ -1,9 +1,9 @@
 {
   "private": true,
   "scripts": {
-    "dev": "node initiate && node initiate && concurrently -n backend,web -c blue,green \"cd backend && uv run codehive serve\" \"cd web && npm run dev\"",
-    "dev:backend": "node initiate && node initiate && cd backend && uv run codehive serve",
-    "dev:web": "node initiate && node initiate && cd web && npm run dev"
+    "dev": "node initiate && node initiate && node initiate && concurrently -n backend,web -c blue,green \"cd backend && uv run codehive serve\" \"cd web && npm run dev\"",
+    "dev:backend": "node initiate && node initiate && node initiate && cd backend && uv run codehive serve",
+    "dev:web": "node initiate && node initiate && node initiate && cd web && npm run dev"
   },
   "devDependencies": {
     "concurrently": "^9.1.2"
